@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="eonithlogo.png">
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div><h1 class="brand">EONITH</h1></div>
+        <div><h2 class="title">Product Selling Form</h2></div>
+        <div class="formbox">
+            <form id="seller-form">
+                <h2>SELLER DETAILS</h2>
+                <h3 class="fn">Seller First Name:</h3>
+                <input type="text" name="seller_first_name" placeholder="Seller First Name" required>
+                <h3 class="ln">Seller Last Name:</h3>
+                <input type="text" name="seller_last_name" placeholder="Seller Last Name" required>
+                <h3 class="sn">Shop Name:</h3>
+                <input type="text" name="shop_name" placeholder="Shop Name" >
+                <h3 class="email">Email ID:</h3>
+                <input type="email" name="email" placeholder="Email ID" required>
+                <h3 class="sd">Shop Address:</h3>
+                <input type="text" name="shop_address" placeholder="Shop Address" required> 
+                <h3 class="state">State:</h3>
+                <input type="text" name="state" placeholder="State" required>
+                <h3 class="city">City:</h3>
+                <input type="text" name="city" placeholder="City" required>
+                <h3 class="pin">PIN Code:</h3>
+                <input type="number" name="code" placeholder="PIN Code" required>
+                <h3 class="phn">Shop Phone Number:</h3>
+                <input type="number" name="shop_phn" placeholder="Shop Phone Number" required>
+                <h3 class="alphn">Seller Phone Number:</h3>
+                <input type="number" name="seller_phn" placeholder="Seller Phone Number" required>
+                <br>
+                <h2>PRODUCT DETAILS</h2>
+                <h3 class="pn">Product Name:</h3>
+                <input type="text" name="product_name" placeholder="Product Name" required>
+                <h3 class="pp">Product Price:</h3>
+                <input type="number" name="product_price" placeholder="Product Price" required>
+                <h3 class="pd">Product Details:</h3>
+                <input type="text" name="product_details" placeholder="Product Details" required>
+                <h3 class="qun">Quantity:</h3>
+                <input type="number" name="quantity" placeholder="Quantity (optional)">
+                <h3 class="warr">Warranty:</h3>
+                <input type="number" name="warranty" placeholder="Warranty" required>
+                <h3 class="slip">Upload PRODUCT image:</h3>
+                <input type="file" id="product_img" placeholder="Choose File" required>
+                <button type="submit" id="submit-btm">Submit</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
